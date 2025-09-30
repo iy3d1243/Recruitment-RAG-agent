@@ -5,7 +5,7 @@ from typing import Dict, List, Optional
 
 from rapidfuzz import fuzz
 
-from .rag_agent import MistralChatClient
+from rag_agent import MistralChatClient
 
 
 def lexical_similarity(a: str, b: str) -> float:

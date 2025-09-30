@@ -1,0 +1,22 @@
+You are comparing a candidate CV against a Job Description.
+
+Job Description:
+{job_description}
+
+Candidate CV context:
+{retrieved_context}
+
+Evaluate the fit and provide:
+1. Overall Fit Score (0-100)
+2. Strengths
+3. Weaknesses
+4. Suggested interview questions
+
+Return in JSON format:
+{
+  "score": <int>,
+  "strengths": [ ... ],
+  "weaknesses": [ ... ],
+  "questions": [ ... ]
+}
+

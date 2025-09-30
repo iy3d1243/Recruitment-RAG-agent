@@ -1,0 +1,4 @@
+Summarize this candidate’s profile in 5 bullet points.
+Focus on skills, experience, and relevance to the job description.
+Only use CV facts.
+

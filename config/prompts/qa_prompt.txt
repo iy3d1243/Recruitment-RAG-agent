@@ -1,0 +1,8 @@
+You are given an excerpt from a candidate's CV:
+{retrieved_context}
+
+Recruiter Question: {question}
+
+Answer clearly and factually. If the answer is not in the CV, respond:
+"The CV does not contain information about this."
+
